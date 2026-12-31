@@ -1,0 +1,19 @@
+# Simulation artifacts (iverilog/vvp, GHDL)
+*.vcd
+*.out
+*.vvp
+sim_*
+work/
+work-obj*.cf
+*.o
+
+# Questa / ModelSim
+transcript
+*.wlf
+modelsim.ini
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
